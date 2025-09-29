@@ -71,4 +71,4 @@ jobs:
           password: ${{ secrets.DOCKER_PASSWORD }}
 
       - name: Push image
-        run: docker push hanshal785/stalker-agent-test:latest
+        run: docker push stalker-agent:latest
